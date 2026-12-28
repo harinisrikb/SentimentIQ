@@ -1,0 +1,21 @@
+SENTIMENTIQ - START HERE (Windows VS Code)
+
+1. Open extracted SentimentIQ folder in VS Code.
+2. In the PowerShell terminal run:
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   Copy-Item .env.example .env
+   notepad .env
+3. Paste your own Apify and Exa API keys into .env, save, close.
+4. Check Apify actor prices/account credits and Exa quotas before running.
+5. Run full pipeline:
+   .\.venv\Scripts\python.exe run.py --days 10 --limit 60 --telegram-terms 1
+6. Display dashboard:
+   .\.venv\Scripts\python.exe -m streamlit run dashboard.py
+7. Open localhost:8501, inspect the source audit and model validation.
+8. Run tests:
+   .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+
+A run may take several minutes. No trading positions are opened.
+No API credentials, market output or fabricated results are bundled.
+See README.md for exact source actors, validation and limitations.

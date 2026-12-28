@@ -1,0 +1,35 @@
+{
+  "window_start": "2026-12-18 16:47:50.950088+00:00",
+  "window_end": "2026-12-28 16:47:50.950088+00:00",
+  "actors": {
+    "LIHKG": "claude_code_reviewer/lihkg-scraper-en",
+    "Naver": "hgservices/naver-stock-discussion-scraper",
+    "Telegram": "ownscraper/telegram-scraper"
+  },
+  "tickers": [
+    "0700.HK",
+    "9988.HK",
+    "1810.HK",
+    "1211.HK",
+    "3690.HK",
+    "005930.KS",
+    "000660.KS",
+    "005380.KS",
+    "035420.KS",
+    "035720.KS"
+  ],
+  "sentiment_method": "finance lexicon zh-Hant/zh-Hans/ko/en",
+  "training_window_start": "2026-11-28 16:47:50.950088+00:00",
+  "training_window_end": "2026-12-28 16:47:50.950088+00:00",
+  "report_window_start": "2026-12-18 16:47:50.950088+00:00",
+  "args": {
+    "days": 10,
+    "limit": 40,
+    "news_limit": 10,
+    "workers": 4,
+    "telegram_terms": 2,
+    "lihkg_details": 1,
+    "reuse": false,
+    "tickers": null
+  }
+}
